@@ -1,4 +1,10 @@
-## Hi there 👋
+### Hi 👋
+
+I'm Walan.
+
+🎓 KMITL : Computer Engineering
+
+🦆 A curious dev duck building across hardware, software, IoT, and AI
 
 <!--
 **ReallyWarm/ReallyWarm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
